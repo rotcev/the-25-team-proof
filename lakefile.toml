@@ -1,0 +1,11 @@
+name = "covering"
+precompileModules = false
+[[lean_lib]]
+name = "Covering"
+precompileModules = true
+roots = ["Covering", "Relabel", "Counting", "SmallLink", "CatalogueSearch", "Links", "LinkReps", "LinkPerm1", "LinkPerm2", "LinkIso", "Placement", "NormalizedLink", "TightPairs", "Dual", "DualRows", "PairCover", "MinimumPoint", "LabelTools", "FirstPartition", "Segments", "SecondData", "SecondVerify", "ExtractSecond", "RootShape", "TightBudget", "FullSeed", "CompleteSeed", "AnchorChoices", "ProjectionMatch", "DoublePlacement", "IncidenceBudget", "ProjectionCode", "KeyIndex", "ThirdPlacement", "DoubleData", "LooseIso", "DoubleAuditCode", "TerminalData", "ThirdAuditCode", "AuditTasks"]
+
+[[lean_lib]]
+name = "LeanAudits"
+precompileModules = false
+roots = ["LinkData0", "LinkData1", "LinkData2", "LinkCompression", "OneAnchor", "TwoAnchorBridge", "ProjectionBridge", "TerminalSound", "ThirdBridge", "DoubleSound", "ThirdSound", "AllAudits", "ExactCovering14", "CoreConclusion", "NearCover", "DblAudit0000", "DblAudit0001", "DblAudit0002", "DblAudit0003", "DblAudit0004", "DblAudit0005", "DblAudit0006", "DblAudit0007", "DblAudit0008", "DblAudit0009", "DblAudit0010", "DblAudit0011", "DblAudit0012", "DblAudit0013", "DblAudit0014", "DblAudit0015", "DblAudit0016", "DblAudit0017", "DblAudit0018", "DblAudit0019", "DblAudit0020", "DblAudit0021", "DblAudit0022", "DblAudit0023", "DblAudit0024", "DblAudit0025", "DblAudit0026", "DblAudit0027", "DblAudit0028", "DblAudit0029", "TrpAudit0000", "TrpAudit0064", "TrpAudit0128", "TrpAudit0192", "TrpAudit0256", "TrpAudit0320", "TrpAudit0384", "TrpAudit0448", "TrpAudit0512", "TrpAudit0576", "TrpAudit0640", "TrpAudit0704", "TrpAudit0768", "TrpAudit0832", "TrpAudit0896", "TrpAudit0960", "TrpAudit1024", "TrpAudit1088", "TrpAudit1152", "TrpAudit1216", "TrpAudit1280", "TrpAudit1344", "TrpAudit1408", "TrpAudit1472", "TrpAudit1536", "TrpAudit1600", "TrpAudit1664", "TrpAudit1728", "EndAudit0000", "EndAudit0001", "EndAudit0002", "EndAudit0003", "EndAudit0004", "EndAudit0005", "EndAudit0006", "EndAudit0007", "EndAudit0008", "EndAudit0009", "EndAudit0010", "EndAudit0011", "EndAudit0012", "EndAudit0013", "EndAudit0014", "EndAudit0015", "EndAudit0016", "EndAudit0017", "EndAudit0018", "EndAudit0019", "EndAudit0020", "EndAudit0021", "EndAudit0022"]
